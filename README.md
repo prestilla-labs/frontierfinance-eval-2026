@@ -59,7 +59,7 @@
 ## Benchmark Results
 
 <p align="center">
-  <img src="figures/fig1_leaderboard.png" alt="FrontierFinance Full 220/220 Leaderboard (11 Systems)" width="100%" />
+  <img src="figures/fig1_leaderboard.png" alt="FrontierFinance Full 220/220 Leaderboard (12 Systems)" width="100%" />
 </p>
 
 ### Full Public FrontierFinance Comparison (220/220 Queries, 11,543 Rubrics)
@@ -70,17 +70,18 @@
 | 2 | Gemini 4 Neon | 66.6% | — | Unaudited | — | — | [MiniMax M4 Blog](https://www.minimax.io/blog/m4)\* |
 | 3 | MiniMax M4 | 64.1% | — | Unaudited | — | — | [MiniMax M4 Blog](https://www.minimax.io/blog/m4)\* |
 | 4 | Samaya Sterling (High) | 60.6% | — | — | $1.83 | 372 s | [Samaya AI](https://samaya.ai) |
-| 5 | Samaya Sterling (Std) | 58.9% | — | — | $0.61 | 282 s | [Samaya AI](https://samaya.ai) / [Benchmarks.Finance](https://benchmarks.finance) |
-| 6 | Claude Opus 5.5 | 57.2% | — | Unaudited | — | — | [MiniMax M4 Blog](https://www.minimax.io/blog/m4)\* |
-| 7 | Legacy Samaya High | 56.0% | — | — | $1.81 | 278 s | [Samaya AI](https://samaya.ai) / [Benchmarks.Finance](https://benchmarks.finance) |
-| 8 | Claude Fable 5.1 (FA v2) | 55.9% | — | — | $6.89 | 268 s | [Samaya AI](https://samaya.ai) / [Benchmarks.Finance](https://benchmarks.finance) |
-| 9 | Muse Spark Open (FA v2) | 53.7% | — | — | — | — | [Benchmarks.Finance](https://benchmarks.finance) |
-| 10 | Claude Opus 5.5 (FA v2) | 50.9% | — | — | $1.87 | 148 s | [Samaya AI](https://samaya.ai) / [Benchmarks.Finance](https://benchmarks.finance) |
-| 11 | GPT-6.2 Sol | 47.0% | — | Unaudited | — | — | [MiniMax M4 Blog](https://www.minimax.io/blog/m4)\* |
+| **5** | **Prestilla (`gpt-6-sol` Sync)** | **60.39%** | **67.69%** | **0 / 220** | **$0.67<sup>†</sup>** | **265 s** | **Prestilla Labs** |
+| 6 | Samaya Sterling (Std) | 58.9% | — | — | $0.61 | 282 s | [Samaya AI](https://samaya.ai) / [Benchmarks.Finance](https://benchmarks.finance) |
+| 7 | Claude Opus 5.5 | 57.2% | — | Unaudited | — | — | [MiniMax M4 Blog](https://www.minimax.io/blog/m4)\* |
+| 8 | Legacy Samaya High | 56.0% | — | — | $1.81 | 278 s | [Samaya AI](https://samaya.ai) / [Benchmarks.Finance](https://benchmarks.finance) |
+| 9 | Claude Fable 5.1 (FA v2) | 55.9% | — | — | $6.89 | 268 s | [Samaya AI](https://samaya.ai) / [Benchmarks.Finance](https://benchmarks.finance) |
+| 10 | Muse Spark Open (FA v2) | 53.7% | — | — | — | — | [Benchmarks.Finance](https://benchmarks.finance) |
+| 11 | Claude Opus 5.5 (FA v2) | 50.9% | — | — | $1.87 | 148 s | [Samaya AI](https://samaya.ai) / [Benchmarks.Finance](https://benchmarks.finance) |
+| 12 | GPT-6.2 Sol | 47.0% | — | Unaudited | — | — | [MiniMax M4 Blog](https://www.minimax.io/blog/m4)\* |
 
 <sub>
 \* Vendor-reported December 2026 scores from <a href="https://www.minimax.io/blog/m4">MiniMax M4 Technical Release</a>; no public raw memos, per-query costs, latencies, or temporal-leak audits are available.<br/>
-† Prestilla Hybrid LLM cost uses 50%-off OpenAI <code>gpt-6-sol</code> Flex Gather ($0.530/q, 205 s median synchronous latency) + 50%-off Google <code>gemini-4-neon</code> Batch Synthesis ($0.429/q, 15–20 min queue per 100q batch), excluding third-party connector fees; standard synchronous list-price equivalent is ~$1.92/q. Fully synchronous Prestilla (<code>gpt-6-sol</code> Flex, see below) scores 60.39% at $0.674/q (~$1.35/q list-price equivalent) in 265 s median latency.
+† Prestilla LLM costs use 50%-off Flex/Batch tiers and exclude third-party connector fees: Hybrid combines <code>gpt-6-sol</code> Flex Gather ($0.530/q, 205 s median synchronous latency) + <code>gemini-4-neon</code> Batch Synthesis ($0.429/q, 15–20 min queue per 100q batch; ~$1.92/q synchronous list-price equivalent); <code>gpt-6-sol</code> Sync runs fully synchronously in 265 s median at $0.674/q (~$1.35/q list-price equivalent).
 </sub>
 
 ---
@@ -192,7 +193,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`final-220-per_item.json`](final-220-per_item.json) | All 11,543 per-rubric 3-judge majority-vote outcomes | 2,252.0 KB | `4e628e91a0e8ac88` |
 | [`final-220-summary.json`](final-220-summary.json) | Aggregate metrics by use case, date cohort, rubric type, and data source | 4.5 KB | `e3f6eacdd95ddad9` |
 | [`final-220-leak-audit.json`](final-220-leak-audit.json) | Per-query point-in-time `publishedAt <= query_date` leak audit (`0/220` leaks) + reconciled Hybrid & baseline scores/costs | 89.3 KB | `d15d2c9797f0ca6f` |
-| [`figures/fig1_leaderboard.png`](figures/fig1_leaderboard.png) | Full 220/220 FrontierFinance leaderboard (11 systems) | 259.1 KB | `cbc8e35d3590122f` |
+| [`figures/fig1_leaderboard.png`](figures/fig1_leaderboard.png) | Full 220/220 FrontierFinance leaderboard (12 systems, Hybrid + Sync) | 276.8 KB | `873be03de6834efe` |
 | [`figures/fig2_use_cases.png`](figures/fig2_use_cases.png) | Accuracy across all 6 FrontierFinance use cases + Must-Have rates | 209.5 KB | `b3840cbc041784f1` |
 | [`figures/fig3_sources_and_cost.png`](figures/fig3_sources_and_cost.png) | Open vs. paywalled data sources + per-query cost histogram | 215.2 KB | `7d51a037534acf23` |
 | [`figures/fig4_rubrics_and_progression.png`](figures/fig4_rubrics_and_progression.png) | Rubric-type qualification rates + controlled full-220 progression | 194.4 KB | `c1ec3253422eb550` |
