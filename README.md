@@ -191,7 +191,7 @@ shasum -a 256 -c SHA256SUMS.txt
 
 | File | Description | Size | SHA-256 (first 16 hex) |
 | :--- | :--- | ---: | :--- |
-| [`paper/Prestilla_FrontierFinance_2026.pdf`](paper/Prestilla_FrontierFinance_2026.pdf) | Full 11-page Prestilla Labs Technical Report (PDF) | 1,081.9 KB | `950c9032fb7bb297` |
+| [`paper/Prestilla_FrontierFinance_2026.pdf`](paper/Prestilla_FrontierFinance_2026.pdf) | Full 11-page Prestilla Labs Technical Report (PDF) | 1,079.7 KB | `47417e9be7ce7d1e` |
 | [`final-220-responses.json`](final-220-responses.json) | All 220 raw institutional memos (`query_id`, `system_summary`) — untouched post-grading | 9,265.1 KB | `0cc875801975c22a` |
 | [`final-220-per_item.json`](final-220-per_item.json) | All 11,543 per-rubric 3-judge majority-vote outcomes | 2,252.0 KB | `4e628e91a0e8ac88` |
 | [`final-220-summary.json`](final-220-summary.json) | Aggregate metrics by use case, date cohort, rubric type, and data source | 4.5 KB | `e3f6eacdd95ddad9` |
