@@ -14,6 +14,7 @@
   </p>
 
   <p>
+    <a href="paper/Prestilla_FrontierFinance_2026.pdf"><img src="assets/badge-report.svg" alt="Technical Report: PDF" /></a>
     <img src="assets/badge-macro.svg" alt="Macro R_all: 70.51%" />
     <img src="assets/badge-must-have.svg" alt="Must-Have Macro: 75.03%" />
     <img src="assets/badge-cost.svg" alt="Cost per Query: $0.96 Flex+Batch" />
@@ -23,6 +24,7 @@
   </p>
 
   <p>
+    <a href="paper/Prestilla_FrontierFinance_2026.pdf"><strong>Technical Report (PDF)</strong></a> ·
     <a href="#accuracy-vs-cost-pareto-frontier">Pareto Frontier</a> ·
     <a href="#benchmark-results">Leaderboard</a> ·
     <a href="#controlled-ablations--held-out-generalization">Ablations</a> ·
@@ -189,6 +191,7 @@ shasum -a 256 -c SHA256SUMS.txt
 
 | File | Description | Size | SHA-256 (first 16 hex) |
 | :--- | :--- | ---: | :--- |
+| [`paper/Prestilla_FrontierFinance_2026.pdf`](paper/Prestilla_FrontierFinance_2026.pdf) | Full 11-page Prestilla Labs Technical Report (PDF) | 1,081.9 KB | `950c9032fb7bb297` |
 | [`final-220-responses.json`](final-220-responses.json) | All 220 raw institutional memos (`query_id`, `system_summary`) — untouched post-grading | 9,265.1 KB | `0cc875801975c22a` |
 | [`final-220-per_item.json`](final-220-per_item.json) | All 11,543 per-rubric 3-judge majority-vote outcomes | 2,252.0 KB | `4e628e91a0e8ac88` |
 | [`final-220-summary.json`](final-220-summary.json) | Aggregate metrics by use case, date cohort, rubric type, and data source | 4.5 KB | `e3f6eacdd95ddad9` |
