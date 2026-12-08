@@ -14,12 +14,12 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/Macro%20R__all-70.51%25-E14D36?style=flat-square" alt="Macro R_all: 70.51%" />
-    <img src="https://img.shields.io/badge/Must--Have%20Macro-75.03%25-442330?style=flat-square" alt="Must-Have Macro: 75.03%" />
-    <img src="https://img.shields.io/badge/Cost%20%2F%20Query-$0.96%20Flex%2BBatch-2B6CB0?style=flat-square" alt="Cost per Query: $0.96 Flex+Batch" />
-    <img src="https://img.shields.io/badge/Temporal%20Leaks-0%20%2F%20220-2F855A?style=flat-square" alt="Temporal Leaks: 0/220" />
-    <img src="https://img.shields.io/badge/Coverage-220%20%2F%20220%20Queries-4A5568?style=flat-square" alt="Coverage: 220/220 Queries" />
-    <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC--BY--4.0-555555?style=flat-square" alt="License: CC-BY-4.0" /></a>
+    <img src="assets/badge-macro.svg" alt="Macro R_all: 70.51%" />
+    <img src="assets/badge-must-have.svg" alt="Must-Have Macro: 75.03%" />
+    <img src="assets/badge-cost.svg" alt="Cost per Query: $0.96 Flex+Batch" />
+    <img src="assets/badge-leaks.svg" alt="Temporal Leaks: 0/220" />
+    <img src="assets/badge-coverage.svg" alt="Coverage: 220/220 Queries" />
+    <a href="LICENSE"><img src="assets/badge-license.svg" alt="License: CC-BY-4.0" /></a>
   </p>
 
   <p>
